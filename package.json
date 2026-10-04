@@ -1,0 +1,21 @@
+{
+  "name": "music-lir",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "test:rust-core": "cargo test --offline --manifest-path tools/core-check/Cargo.toml",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "dev:desktop": "npm run tauri:dev --workspace @music-lir/desktop",
+    "build:desktop": "npm run tauri:build --workspace @music-lir/desktop",
+    "build:extension": "npm run build --workspace @music-lir/browser-extension"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music Lir Browser Helper</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">MUSIC LIR</p>
+      <h1>Browser helper</h1>
+      <p>Copy the endpoint and pairing token from the desktop app settings.</p>
+      <form>
+        <label>Desktop endpoint <input id="endpoint" type="url" required /></label>
+        <label>Pairing token <input id="token" type="password" required /></label>
+        <button type="submit">Save and connect</button>
+      </form>
+      <p id="status" role="status">Not connected</p>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>
+

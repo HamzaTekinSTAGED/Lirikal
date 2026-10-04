@@ -1,0 +1,10 @@
+node_modules/
+dist/
+target/
+*.log
+.DS_Store
+.idea/
+.vscode/
+apps/browser-extension/build/
+apps/desktop/src-tauri/gen/
+

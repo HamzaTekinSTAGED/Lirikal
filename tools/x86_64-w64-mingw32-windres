@@ -1,0 +1,16 @@
+#!/bin/sh
+# Cargo check does not link the Windows binary, but tauri-build still insists on invoking
+# windres. This tiny check-only shim creates the expected output so Rust can type-check the app.
+output=""
+previous=""
+for argument in "$@"; do
+  if [ "$previous" = "-o" ]; then
+    output="$argument"
+    break
+  fi
+  previous="$argument"
+done
+if [ -n "$output" ]; then
+  touch "$output"
+fi
+exit 0

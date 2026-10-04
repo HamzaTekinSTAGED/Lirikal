@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Music Lir Browser Helper",
+  "version": "0.1.0",
+  "description": "Sends local YouTube and Spotify Web playback state to Music Lir.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.youtube.com/*", "https://open.spotify.com/*"],
+  "background": { "scripts": ["background.js"] },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*", "https://open.spotify.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "options_ui": { "page": "options.html", "open_in_tab": true },
+  "browser_specific_settings": {
+    "gecko": { "id": "music-lir@local", "strict_min_version": "121.0" }
+  },
+  "action": { "default_title": "Music Lir settings" }
+}
+

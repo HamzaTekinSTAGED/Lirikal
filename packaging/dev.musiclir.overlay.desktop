@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Music Lir
+Comment=Five-line synchronized lyrics overlay
+Exec=/home/staged/.local/bin/music-lir-launcher
+TryExec=/home/staged/.local/bin/music-lir
+Icon=dev.musiclir.overlay
+Terminal=false
+Categories=AudioVideo;Audio;
+StartupNotify=false
+Keywords=lyrics;music;spotify;youtube;
