@@ -4,6 +4,28 @@ Music Lir is a small Windows and Kubuntu desktop companion that displays synchro
 
 The app is designed as a private, local-first MVP: there are no accounts, analytics, cloud backend, or lyric uploads.
 
+## Screenshots
+
+These captures show the app's React interface rendered in Chromium with demo playback data and original sample lyrics. They illustrate the active playback layout; native window decorations, desktop transparency, and Spotify/YouTube connectivity are not demonstrated in these captures. The pairing token shown below is a nonfunctional placeholder.
+
+### Lyrics during playback
+
+The floating overlay shows two previous lines, the current line in bold, and two upcoming lines. When unlocked, the top strip provides a drag area and a **Lock** button.
+
+![Unlocked lyric overlay during demo playback, with the current line highlighted](docs/screenshots/overlay-unlocked.png)
+
+### Locked overlay
+
+Locking the overlay hides the toolbar for an unobtrusive view. In the desktop app, locked mode also lets clicks pass through to the window underneath; press `Ctrl+Alt+Shift+L` to unlock it.
+
+![Locked lyric overlay with five lines and no toolbar](docs/screenshots/overlay-locked.png)
+
+### Settings
+
+The settings window brings together browser pairing, connection status, keyboard shortcuts, font size, opacity, and launch-at-sign-in preferences.
+
+![Music Lir settings with demo browser connection and placeholder pairing token](docs/screenshots/settings.png)
+
 ## What is implemented
 
 - Five-line overlay: two previous lines, the highlighted current line, and two upcoming lines.
